@@ -23,7 +23,7 @@ A single Docker image with every tool needed to reproduce the protocol. Pinned v
 ### Build the image
 
 ```bash
-git clone https://github.com/AndreaGuarracino/rat-chapter.git
+git clone https://github.com/guarracinolab/rat-chapter.git
 cd rat-chapter/Docker
 docker build -t rat-pangenome-tools .
 ```

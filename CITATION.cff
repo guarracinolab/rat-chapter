@@ -6,7 +6,7 @@ title: >-
   Pangenome Graph Construction, Variant Calling, and Phenome-Wide Association
   in the HXB/BXH Rat Panel (companion repository)
 type: software
-repository-code: "https://github.com/AndreaGuarracino/rat-chapter"
+repository-code: "https://github.com/guarracinolab/rat-chapter"
 authors:
   - family-names: Villani
     given-names: Flavia

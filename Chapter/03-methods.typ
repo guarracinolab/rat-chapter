@@ -4,10 +4,10 @@ To run everything in this protocol we provide the `rat-pangenome-tools` Docker c
 
 == Docker set-up
 
-All tools are bundled in a single Docker image built from the `Docker/Dockerfile` in the chapter's companion repository at #link("https://github.com/AndreaGuarracino/rat-chapter")[github.com/AndreaGuarracino/rat-chapter]. The build is a one-time step that produces a self-contained image with PGGB, VG, ODGI, the SV callers, and the rest of the toolchain. Clone the repository, build the image, and launch the container with your local data directories mounted into `/workspace`:
+All tools are bundled in a single Docker image built from the `Docker/Dockerfile` in the chapter's companion repository at #link("https://github.com/guarracinolab/rat-chapter")[github.com/guarracinolab/rat-chapter]. The build is a one-time step that produces a self-contained image with PGGB, VG, ODGI, the SV callers, and the rest of the toolchain. Clone the repository, build the image, and launch the container with your local data directories mounted into `/workspace`:
 
 ```bash
-git clone https://github.com/AndreaGuarracino/rat-chapter.git
+git clone https://github.com/guarracinolab/rat-chapter.git
 cd rat-chapter/Docker
 docker build -t rat-pangenome-tools .
 docker run -it --rm \
